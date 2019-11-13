@@ -4,10 +4,10 @@ These are the course pages for the **Popular Music Politics** course at the Univ
 
 
 
-## Assessment Details## 
+## Assessment Details
 
-## Reading List## 
+## Reading List
 
-## Week 1: Introduction## 
+## Week 1: Introduction
 
-## Week 2: Issues: Gender## 
+## Week 2: Issues: Gender
