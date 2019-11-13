@@ -2,6 +2,8 @@ These are the course pages for the **Popular Music Politics** course at the Univ
 
 ## Course Information and Handbook## 
 
+
+
 ## Assessment Details## 
 
 ## Reading List## 
